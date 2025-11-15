@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec; /* Warna background pink muda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 90%;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Membuat foto jadi bulat */
+    object-fit: cover; /* Agar foto tidak gepeng */
+    border: 5px solid #e91e63; /* Bingkai pink */
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+h2 {
+    color: #e91e63; /* Warna pink tua */
+}
+
+p {
+    color: #555;
+    font-size: 16px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#yes-btn {
+    background-color: #4CAF50; /* Hijau */
+    color: white;
+}
+
+#no-btn {
+    background-color: #f44336; /* Merah */
+    color: white;
+}
+
+/* Class untuk menyembunyikan pesan sukses di awal */
+.hidden {
+    display: none;
+}
+
+
+
+
+
+
